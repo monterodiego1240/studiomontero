@@ -433,8 +433,19 @@
            RESPONSIVE (Mejorado para jerarquía visual)
            ========================================= */
         @media (max-width: 900px) {
-            .hero-content h1 { font-size: 2.5rem; line-height: 1.2; }
-            .hero-content { padding: 30px 20px; width: 95%; text-align: center; }
+            /* AJUSTES ESPECÍFICOS PARA MÓVIL EN EL HERO */
+            .hero-content .tagline { font-size: 2.2rem; margin-bottom: 10px; } /* Texto más pequeño para móvil */
+            .hero-content h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 15px; }
+            .hero-content p { font-size: 1rem; margin-bottom: 25px; }
+            
+            /* Caja del Hero ajustada para móvil */
+            .hero-content { 
+                padding: 40px 25px; 
+                width: 90%; /* Ancho cómodo en celular */
+                text-align: center; 
+                border-radius: 30px; /* Bordes menos redondeados en móvil para que se vea mejor */
+                max-width: 100%; /* Asegura que no se desborde */
+            }
             
             /* Botones del Hero */
             .hero-btns {
@@ -895,37 +906,61 @@
             else { header.classList.remove('scrolled'); }
         });
 
-        // DATOS DE LA GALERÍA ACTUALIZADOS - RUTAS LOCALES RESTAURADAS
+        // DATOS DE LA GALERÍA ACTUALIZADOS (7 Categorías)
         const galleryData = {
             'minimalista': [
-                'images/minimalistas1.jpeg', 'images/minimalistas2.jpeg', 'images/minimalistas3.jpeg',
-                'images/minimalistas4.jpeg', 'images/minimalistas5.jpeg', 'images/minimalistas6.jpeg',
-                'images/minimalistas7.jpeg', 'images/minimalistas8.jpeg', 'images/minimalistas9.jpeg',
+                'images/minimalistas1.jpeg', 
+                'images/minimalistas2.jpeg', 
+                'images/minimalistas3.jpeg',
+                'images/minimalistas4.jpeg', 
+                'images/minimalistas5.jpeg', 
+                'images/minimalistas6.jpeg',
+                'images/minimalistas7.jpeg', 
+                'images/minimalistas8.jpeg', 
+                'images/minimalistas9.jpeg',
                 'images/minimalistas10.jpeg'
             ],
             'glam': [
-                'images/brillo1.jpeg', 'images/brillo2.jpeg', 'images/brillo3.jpeg',
-                'images/brillo4.jpeg', 'images/brillo5.jpeg'
+                'images/brillo1.jpeg', 
+                'images/brillo2.jpeg', 
+                'images/brillo3.jpeg',
+                'images/brillo4.jpeg', 
+                'images/brillo5.jpeg',
             ],
             'art': [
-                'images/mano1.jpeg', 'images/mano2.jpeg', 'images/mano3.jpeg',
-                'images/mano4.jpeg', 'images/mano5.jpeg'
+                'images/mano1.jpeg', 
+                'images/mano2.jpeg',
+                'images/mano3.jpeg',
+                'images/mano4.jpeg', 
+                'images/mano5.jpeg',
             ],
             'pedicura': [
-                'images/pedicura1.jpeg', 'images/pedicura2.jpeg', 'images/pedicura3.jpeg',
-                'images/pedicura4.jpeg', 'images/pedicura5.jpeg'
+                'images/pedicura1.jpeg', 
+                'images/pedicura2.jpeg',
+                'images/pedicura3.jpeg',
+                'images/pedicura4.jpeg', 
+                'images/pedicura5.jpeg',
             ],
             'esculturales': [
-                'images/esculturales1.jpeg', 'images/esculturales2.jpeg', 'images/esculturales3.jpeg',
-                'images/esculturales4.jpeg', 'images/esculturales5.jpeg'
+                'images/esculturales1.jpeg', 
+                'images/esculturales2.jpeg',
+                'images/esculturales3.jpeg',
+                'images/esculturales4.jpeg', 
+                'images/esculturales5.jpeg',
             ],
             'softgel': [
-                'images/gel1.jpeg', 'images/gel2.jpeg', 'images/gel3.jpeg',
-                'images/gel4.jpeg', 'images/gel5.jpeg'
+                'images/gel1.jpeg',
+                'images/gel2.jpeg',
+                'images/gel3.jpeg',
+                'images/gel4.jpeg', 
+                'images/gel5.jpeg',
             ],
             'efectos': [
-                'images/efecto1.jpeg', 'images/efecto2.jpeg', 'images/efecto3.jpeg',
-                'images/efecto4.jpeg', 'images/efecto5.jpeg'
+                'images/efecto1.jpeg',
+                'images/efecto2.jpeg',
+                'images/efecto3.jpeg',
+                'images/efecto4.jpeg', 
+                'images/efecto5.jpeg',
             ]
         };
 
